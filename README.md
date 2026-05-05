@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -75,8 +74,8 @@ img {
     <p>What do you always call me?</p>
 
     <button onclick="wrong()">Airell</button><br>
-    <button onclick="wrong()">Sayang</button><br>
-    <button onclick="nextPage(3)">Baby</button>
+    <button onclick="wrong()">Baby</button><br>
+    <button onclick="nextPage(3)">Sayang</button>
   </div>
 
   <!-- PAGE 3 -->
@@ -91,8 +90,7 @@ img {
     <h1 class="fade">For you, baby 🤍</h1>
     <p class="fade">I hope you say yes.</p>
 
-    <!-- REPLACE IMAGE BELOW -->
-    <img src="invitation.png" class="fade">
+       <img src="invitation.png" class="fade">
   </div>
 
 </div>
